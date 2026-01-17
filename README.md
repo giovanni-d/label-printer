@@ -35,3 +35,7 @@ deno task repl
 | `deno task fmt`     | Check formatting         |
 | `deno task fmt:fix` | Fix formatting           |
 | `deno task lint`    | Run linter               |
+
+## References
+
+https://www.zebra.com/content/dam/support-dam/en/documentation/unrestricted/guide/software/cpcl-link-os-pg-en.pdf
