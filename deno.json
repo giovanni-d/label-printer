@@ -1,0 +1,14 @@
+{
+  "version": "0.1.0",
+  "imports": {
+    "@std/dotenv": "jsr:@std/dotenv@^0.225.6",
+    "webbluetooth": "npm:webbluetooth@^3.3.2"
+  },
+  "tasks": {
+    "start": "deno run --allow-read --allow-env --allow-ffi src/main.ts",
+    "repl": "deno run --allow-read --allow-env --allow-ffi src/printer-repl.ts",
+    "fmt": "deno fmt --check",
+    "fmt:fix": "deno fmt",
+    "lint": "deno lint"
+  }
+}
